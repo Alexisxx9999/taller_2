@@ -7,7 +7,7 @@ Este diagrama muestra la interacción entre el usuario y el sistema principal, a
 ```mermaid
 graph LR
     %% Usuarios del Sistema
-    Usuario["👤<br/>Usuario de Finanzas<br/>Personales<br/><br/>[Person]"]
+    Usuario["<br/>Usuario de Finanzas<br/>Personales<br/><br/>[Person]"]
     
     %% Sistema Principal
     Sistema["<br/>Gestor de Finanzas<br/>Personales Asistido por IA<br/><br/>[Software System]"]
