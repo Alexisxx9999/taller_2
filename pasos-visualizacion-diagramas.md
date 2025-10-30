@@ -10,11 +10,11 @@ graph LR
     Usuario["👤<br/>Usuario de Finanzas<br/>Personales<br/><br/>[Person]"]
     
     %% Sistema Principal
-    Sistema["📱<br/>Gestor de Finanzas<br/>Personales Asistido por IA<br/><br/>[Software System]"]
+    Sistema["<br/>Gestor de Finanzas<br/>Personales Asistido por IA<br/><br/>[Software System]"]
     
     %% Sistemas Externos
-    Firebase["🔥<br/>Firebase<br/>Base de Datos y<br/>Autenticación<br/><br/>[External System]"]
-    Gemini["🤖<br/>Google Gemini API<br/>Procesamiento<br/>de IA<br/><br/>[External System]"]
+    Firebase["<br/>Firebase<br/>Base de Datos y<br/>Autenticación<br/><br/>[External System]"]
+    Gemini["<br/>Google Gemini API<br/>Procesamiento<br/>de IA<br/><br/>[External System]"]
     
     %% Interacciones
     Usuario -.->|"Registra transacciones<br/>Visualiza reportes<br/>Recibe recomendaciones"| Sistema
@@ -40,26 +40,26 @@ Este diagrama detalla la arquitectura interna del sistema, mostrando los princip
 ```mermaid
 graph TB
     %% Usuario
-    Usuario["👤<br/>Usuario de Finanzas<br/>Personales<br/><br/>[Person]"]
+    Usuario["<br/>Usuario de Finanzas<br/>Personales<br/><br/>[Person]"]
     
     %% Aplicación Móvil Flutter
-    subgraph AppMobile["📱 Aplicación Móvil Flutter [Mobile App]"]
-        UI["🖥️<br/>Interfaz de Usuario<br/>Screens, Widgets<br/>Navigation<br/><br/>[Flutter App]"]
-        ViewModel["⚙️<br/>ViewModels<br/>Business Logic<br/>MVVM Pattern<br/><br/>[Flutter App]"]
-        State["🔄<br/>State Management<br/>Riverpod Provider<br/>Reactive Updates<br/><br/>[Flutter App]"]
+    subgraph AppMobile[" Aplicación Móvil Flutter [Mobile App]"]
+        UI["<br/>Interfaz de Usuario<br/>Screens, Widgets<br/>Navigation<br/><br/>[Flutter App]"]
+        ViewModel["<br/>ViewModels<br/>Business Logic<br/>MVVM Pattern<br/><br/>[Flutter App]"]
+        State["<br/>State Management<br/>Riverpod Provider<br/>Reactive Updates<br/><br/>[Flutter App]"]
     end
     
     %% Servicios Backend
-    subgraph Backend["☁️ Servicios Backend [Backend Services]"]
-        Auth["🔐<br/>Firebase Authentication<br/>Login, Registro<br/>Biometría<br/><br/>[Firebase Service]"]
-        Firestore["💾<br/>Cloud Firestore<br/>Transacciones, Usuarios<br/>Configuración<br/><br/>[Firebase Service]"]
-        Storage["📁<br/>Firebase Storage<br/>Archivos adjuntos<br/>Reportes PDF<br/><br/>[Firebase Service]"]
+    subgraph Backend[" Servicios Backend [Backend Services]"]
+        Auth["<br/>Firebase Authentication<br/>Login, Registro<br/>Biometría<br/><br/>[Firebase Service]"]
+        Firestore["<br/>Cloud Firestore<br/>Transacciones, Usuarios<br/>Configuración<br/><br/>[Firebase Service]"]
+        Storage["<br/>Firebase Storage<br/>Archivos adjuntos<br/>Reportes PDF<br/><br/>[Firebase Service]"]
     end
     
     %% Servicios de IA
-    subgraph AI["🤖 Servicios de Inteligencia Artificial [AI Services]"]
-        GeminiAPI["🧠<br/>Google Gemini API<br/>Clasificación automática<br/>de transacciones<br/><br/>[External API]"]
-        AIProcessor["⚡<br/>Procesador de IA<br/>Análisis de patrones<br/>Recomendaciones<br/><br/>[AI Service]"]
+    subgraph AI[" Servicios de Inteligencia Artificial [AI Services]"]
+        GeminiAPI["<br/>Google Gemini API<br/>Clasificación automática<br/>de transacciones<br/><br/>[External API]"]
+        AIProcessor["<br/>Procesador de IA<br/>Análisis de patrones<br/>Recomendaciones<br/><br/>[AI Service]"]
     end
     
     %% Interacciones
@@ -111,9 +111,9 @@ graph TB
 3. Se abrirá una nueva pestaña con el diagrama renderizado
 
 ### Características de los Diagramas
-- ✅ **Estilo profesional** con colores modernos
-- ✅ **Iconos descriptivos** para mejor comprensión
-- ✅ **Etiquetas de tipo** estándar [Person], [Software System], etc.
-- ✅ **Líneas punteadas** para conexiones elegantes
-- ✅ **Colores diferenciados** por tipo de componente
-- ✅ **Estructura clara** y jerárquica
+-  **Estilo profesional** con colores modernos
+-  **Iconos descriptivos** para mejor comprensión
+-  **Etiquetas de tipo** estándar [Person], [Software System], etc.
+-  **Líneas punteadas** para conexiones elegantes
+-  **Colores diferenciados** por tipo de componente
+-  **Estructura clara** y jerárquica
